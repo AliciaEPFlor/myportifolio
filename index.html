@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06194f">
+<meta name="description" content="Portfólio pessoal em estilo pirata pixel art.">
+<title>Portfólio Pirata — Alicia Flor</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-mode is-intro-active">
+<div class="scene" id="scene">
+  <div class="sky" aria-hidden="true"></div>
+
+  <section class="intro" aria-label="Introdução do portfólio">
+    <img class="moon" src="assets/lua.png" alt="" aria-hidden="true">
+
+    <div class="cloud-layer cloud-layer-back" aria-hidden="true">
+      <img class="cloud c1" src="assets/nuvem-03.png" alt="">
+      <img class="cloud c2" src="assets/nuvem-06.png" alt="">
+      <img class="cloud c3" src="assets/nuvem-08.png" alt="">
+      <img class="cloud c4" src="assets/nuvem-10.png" alt="">
+    </div>
+
+    <img class="luffy" src="assets/luffy-gear5.png" alt="Luffy em sua forma Gear 5">
+
+    <div class="welcome">
+      <img class="welcome-art" src="assets/bem-vindo-completo.png" alt="Bem-vindo ao meu portfólio. Vamos começar a se aprofundar no oceano da Grand Line?">
+      <button class="continue" type="button" aria-label="Continuar">
+        <img src="assets/botao.png" alt="">
+      </button>
+    </div>
+
+    <div class="cloud-layer cloud-layer-front" aria-hidden="true">
+      <img class="cloud c5" src="assets/nuvem-01.png" alt="">
+      <img class="cloud c6" src="assets/nuvem-02.png" alt="">
+      <img class="cloud c7" src="assets/nuvem-04.png" alt="">
+      <img class="cloud c8" src="assets/nuvem-05.png" alt="">
+      <img class="cloud c9" src="assets/nuvem-07.png" alt="">
+      <img class="cloud c10" src="assets/nuvem-09.png" alt="">
+    </div>
+  </section>
+
+  <section class="video-screen" id="videoScreen" aria-label="Apresentação em vídeo">
+    <video id="introVideo" preload="auto" playsinline muted
+      disablepictureinpicture
+      disableremoteplayback
+      controlslist="nodownload noplaybackrate noremoteplayback"
+      tabindex="-1">
+      <source src="assets/video-transicao.mp4" type="video/mp4">
+      Seu navegador não consegue reproduzir este vídeo.
+    </video>
+  </section>
+</div>
+
+<div class="portfolio-app" id="portfolioApp">
+<div class="ocean" aria-hidden="true"><img class="moon-nika" src="images/nika-sombra.png" alt=""></div>
+<div class="ship-lane" aria-hidden="true"><img class="ship-primary" src="images/navio-referencia-recortado.png" alt=""></div>
+<header class="site-header">
+ <a class="brand" href="#inicio" data-screen-link="inicio" aria-label="Voltar para o início"><img src="images/jolly-roger.png" alt="Logo pirata"></a>
+ <nav class="main-nav" aria-label="Navegação principal">
+  <a href="#inicio" data-screen-link="inicio" class="active">Início</a>
+  <a href="#sobre" data-screen-link="sobre">Sobre</a>
+  <a href="#projetos" data-screen-link="projetos">Projetos</a>
+  <a href="#contato" data-screen-link="contato">Contato</a>
+  <button class="sun-button" type="button" aria-label="Alternar para modo claro" title="Alternar tema">☾</button>
+ </nav>
+</header>
+<main>
+<section class="screen home-screen active" id="inicio" aria-label="Início">
+ <div class="home-layout">
+  <div class="home-side"><a class="wood-button" href="#sobre" data-screen-link="sobre">Conheça mais! <b>➜</b></a></div>
+  <article class="paper home-paper">
+   <span class="scroll-rod scroll-rod-left" aria-hidden="true"></span><span class="scroll-rod scroll-rod-right" aria-hidden="true"></span>
+   <p class="eyebrow">Bem-vindo(a) ao meu pequeno oceano!</p>
+   <h1>Olá, eu sou <span>Alicia Flor</span></h1>
+   <p class="lead">Estudante de Desenvolvimento de Sistemas<br>e exploradora de ideias digitais.</p>
+   <p>Este é meu espaço para compartilhar projetos, aprendizados e um pouco da minha jornada pelo mundo da tecnologia.</p>
+  </article>
+ </div>
+</section>
+<section class="screen" id="sobre" aria-label="Sobre">
+ <div class="about-grid">
+  <figure class="portrait"><img src="images/foto-alicia.png" alt="Retrato em pixel art"></figure>
+  <article class="paper bio">
+   <h3>Minha história</h3>
+   <p>Sou estudante do curso técnico em Desenvolvimento de Sistemas na Escola SENAI “Prof. João Baptista Salles da Silva”, com grande interesse em transformar ideias em soluções digitais funcionais.</p>
+   <p>Durante minha formação, tenho desenvolvido projetos práticos utilizando JavaScript, Python, HTML, CSS, PHP e banco de dados SQL, sempre buscando escrever um código limpo e bem estruturado.</p>
+   <p>Sou uma pessoa proativa, com facilidade para aprender novas tecnologias e resolver problemas de forma criativa. Acredito que a programação é uma ferramenta poderosa para impactar positivamente a vida das pessoas e otimizar processos.</p>
+   <div class="facts"><span>⌘ Desenvolvimento</span><span>⌖ Brasil</span><span>♥ One Piece</span></div>
+  </article>
+  <aside class="paper skills"><h3>Minhas habilidades</h3>
+   <div class="skill"><label>HTML &amp; CSS</label><div class="meter"><i style="width:88%"></i></div></div>
+   <div class="skill"><label>JavaScript</label><div class="meter orange"><i style="width:76%"></i></div></div>
+   <div class="skill"><label>Python</label><div class="meter yellow"><i style="width:65%"></i></div></div>
+   <div class="skill"><label>PHP</label><div class="meter blue"><i style="width:70%"></i></div></div>
+   <div class="skill"><label>SQL / Banco de dados</label><div class="meter green"><i style="width:68%"></i></div></div>
+   <div class="skill"><label>Trabalho em equipe</label><div class="meter purple"><i style="width:85%"></i></div></div>
+  </aside>
+ </div>
+ <div class="about-extras">
+  <article class="paper"><h3>Minha trajetória</h3><ul class="timeline">
+   <li><b>2016–2018</b><span>Apresentação de dança hip-hop e apresentação musical.</span></li>
+   <li><b>2021</b><span>Participação em basquete, Taekwondo e grupo de dança em Vinhedo.</span></li>
+   <li><b>2025</b><span>Grupo de apoio escolar, Juventudes Anti-Misoginia, projetos de conscientização, pintura mural e participação em olimpíadas (OBG, OBMEP, OP e OBA).</span></li>
+   <li><b>2026</b><span>GrandPrix SENAI, grupo NPA-ADC, Juventudes Anti-Misoginia e desenvolvimento de site para o projeto ODS 12.</span></li>
+  </ul></article>
+  <article class="paper"><h3>Conquistas</h3><ul class="treasures">
+   <li>Medalha de prata na OBG (2025)</li><li>Certificados de participação em projetos escolares e SELIBI (2025)</li><li>Certificado de participação no GrandPrix SENAI (2026)</li><li>Participação em iniciativas de impacto social e educação</li>
+  </ul></article>
+ </div>
+ <div class="interest-scrolls">
+  <article class="paper"><h3>Meus hobbies</h3><p>Tocar guitarra · Desenhar · Pintar · Estudar programação · Assistir</p></article>
+  <article class="paper"><h3>Animes</h3><p>One Piece · Dr. Stone · Attack on Titan · Jujutsu Kaisen · My Hero Academia · Diários de uma Apotecária · A Voz do Silêncio</p></article>
+  <article class="paper"><h3>Músicas</h3><p>Self Aware · Bling-Bang-Bang-Born · Mania de Você · In Bloom · País Tropical · Atlantis · bellyache</p></article>
+ </div>
+</section>
+<section class="screen" id="projetos" aria-label="Projetos">
+ <div class="projects-layout">
+  <aside class="project-filters">
+   <a class="wood-button" href="#projetos">Código</a>
+   <a class="wood-button" href="#projetos">Criação</a>
+   <a class="wood-button" href="#projetos">Aprendizado</a>
+   <a class="wood-button" href="#projetos">E muito mais!</a>
+  </aside>
+  <div class="project-grid">
+   <article class="paper project-card">
+    <img src="images/projeto-moda.png" alt="Capa do projeto Moda Sustentável">
+    <div>
+     <span class="tag">Web · ODS 12</span>
+     <h3>Moda Sustentável</h3>
+     <p>Aplicação web desenvolvida no projeto NPA-ADC, conectando tecnologia e sustentabilidade.</p>
+     <p class="tech">HTML · CSS · JavaScript</p>
+     <a class="red-button" href="https://github.com/AliciaEPFlor/moda" target="_blank" rel="noreferrer">Ver projeto <b>➜</b></a>
+    </div>
+   </article>
+   <article class="paper project-card">
+    <img src="images/projeto-wwanalog.png" alt="Capa do projeto WWAnalog">
+    <div>
+     <span class="tag">Wiki · PHP</span>
+     <h3>WWAnalog</h3>
+     <p>Projeto integrador: uma wiki dedicada a catalogar obras de Analog Horror.</p>
+     <p class="tech">PHP · PostgreSQL · CSS</p>
+     <a class="red-button" href="https://github.com/AliciaEPFlor/wwanalog" target="_blank" rel="noreferrer">Ver repositório <b>➜</b></a>
+    </div>
+   </article>
+   <article class="paper project-card">
+    <img src="images/projeto-dulzia.png" alt="Capa do projeto Doces Dulzia">
+    <div>
+     <span class="tag">Web · CSS</span>
+     <h3>Doces Dulzia</h3>
+     <p>Site de loja de doces e receitas desenvolvido apenas com CSS e estruturação visual.</p>
+     <p class="tech">HTML · CSS</p>
+     <a class="red-button" href="https://github.com/AliciaEPFlor/Doces-Dulzia" target="_blank" rel="noreferrer">Ver repositório <b>➜</b></a>
+    </div>
+   </article>
+   <article class="paper project-card">
+    <img src="images/projeto-surpresa.png" alt="Capa do projeto Surpresa de Aniversário">
+    <div>
+     <span class="tag">Web · Homenagem</span>
+     <h3>Surpresa de Aniversário</h3>
+     <p>Site de mensagens desenvolvido como presente surpresa para o professor Luiz Platini.</p>
+     <p class="tech">HTML · CSS · JavaScript</p>
+     <a class="red-button" href="https://github.com/AliciaEPFlor/Site_Surpresa_Platini" target="_blank" rel="noreferrer">Ver repositório <b>➜</b></a>
+    </div>
+   </article>
+  </div>
+ </div>
+ <div class="paper project-note"><img src="images/logo-pirata.png" alt="Logo pirata"><p><strong>Todo projeto é uma nova ilha para explorar.</strong><br>Novos trabalhos serão adicionados conforme minha jornada continuar.</p></div>
+</section>
+<section class="screen" id="contato" aria-label="Contato">
+ <div class="contact-grid">
+  <article class="paper contact-card"><h3>Encontre-me por aqui</h3>
+   <a href="https://www.linkedin.com/in/alicia-elizabeth-pilar-flor/" target="_blank" rel="noreferrer"><span>in</span> LinkedIn</a>
+   <a href="https://github.com/AliciaEPFlor" target="_blank" rel="noreferrer"><span>⌘</span> GitHub</a>
+   <a href="https://www.instagram.com/_oleandro._.verde_/" target="_blank" rel="noreferrer"><span>◎</span> Instagram</a>
+   <a href="https://www.instagram.com/_oleandro._.toca_/" target="_blank" rel="noreferrer"><span>♫</span> Instagram música</a>
+  </article>
+  <article class="paper contact-card"><h3>Uma mensagem no horizonte</h3><p>Você pode entrar em contato diretamente pelos meus perfis profissionais. Será um prazer conhecer sua ideia!</p><button class="red-button copy-email-btn" type="button" data-email="aliciaelizabethpilarflor@gmail.com">Enviar e-mail <b>➜</b></button><span class="copy-feedback" role="status" aria-live="polite"></span></article>
+ </div>
+</section>
+</main>
+<footer><p>© 2026 Alicia Flor · Feito com criatividade, código e espírito aventureiro.</p></footer>
+</div>
+<script src="js/script.js"></script>
+</body></html>

@@ -1,0 +1,11 @@
+Coloque nesta pasta (fonts/) os arquivos das fontes escolhidas para o portfólio:
+
+1. ONE PIECE (by Phantom King Graphics - FontSpace / DaFont):
+   - Salve como: ONE-PIECE.ttf (ou ONE-PIECE.woff2)
+   - Utilizada nos títulos (h1, h2, h3), barra de navegação e botões de destaque.
+
+2. Road Captain (by noahtype - FontSpace):
+   - Salve como: Road-Captain.ttf (ou Road-Captain.woff2)
+   - Utilizada em todos os textos escritos, parágrafos, subtítulos, listas, tags e rodapé.
+
+Observação: O CSS já está configurado para carregar tanto as fontes instaladas localmente no sistema operacional quanto os arquivos colocados nesta pasta.

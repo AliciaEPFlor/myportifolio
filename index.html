@@ -1,184 +1,387 @@
+<!-- Declara ao navegador que este documento segue o padrão HTML5 -->
 <!doctype html>
+<!-- Abre a tag raiz do documento e define o idioma principal como Português do Brasil -->
 <html lang="pt-BR">
+<!-- Inicia o cabeçalho técnico da página (metadados, título e folha de estilos) -->
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Define a codificação de caracteres como UTF-8 (suporta acentos e cedilha) -->
+<meta charset="utf-8">
+<!-- Ajusta a largura da página ao tamanho da tela do dispositivo (responsividade) -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Define a cor da barra superior do navegador em dispositivos móveis (#06194f) -->
 <meta name="theme-color" content="#06194f">
+<!-- Fornece uma descrição resumida do site para mecanismos de busca -->
 <meta name="description" content="Portfólio pessoal em estilo pirata pixel art.">
-<title>Portfólio Pirata — Alicia Flor</title><link rel="stylesheet" href="css/style.css">
+<!-- Define o título exibido na aba do navegador -->
+<title>Portfólio Pirata — Alicia Flor</title>
+<!-- Importa a folha de estilos CSS externa localizada em css/style.css -->
+<link rel="stylesheet" href="css/style.css">
+<!-- Fecha o cabeçalho técnico -->
 </head>
+<!-- Inicia o corpo visível da página já ativando o modo escuro e o bloqueio de rolagem da introdução -->
 <body class="dark-mode is-intro-active">
+<!-- Contêiner principal da cena de abertura (tela de boas-vindas + vídeo de transição) -->
 <div class="scene" id="scene">
+  <!-- Camada de fundo com a imagem do céu estrelado (oculta de leitores de tela por ser decorativa) -->
   <div class="sky" aria-hidden="true"></div>
 
+  <!-- Seção da tela inicial de boas-vindas -->
   <section class="intro" aria-label="Introdução do portfólio">
+    <!-- Imagem decorativa da lua posicionada atrás do personagem -->
     <img class="moon" src="assets/lua.png" alt="" aria-hidden="true">
 
+    <!-- Camada de nuvens que passam atrás do Luffy -->
     <div class="cloud-layer cloud-layer-back" aria-hidden="true">
+      <!-- Nuvem decorativa 1 (fundo) -->
       <img class="cloud c1" src="assets/nuvem-03.png" alt="">
+      <!-- Nuvem decorativa 2 (fundo) -->
       <img class="cloud c2" src="assets/nuvem-06.png" alt="">
+      <!-- Nuvem decorativa 3 (fundo) -->
       <img class="cloud c3" src="assets/nuvem-08.png" alt="">
+      <!-- Nuvem decorativa 4 (fundo) -->
       <img class="cloud c4" src="assets/nuvem-10.png" alt="">
+    <!-- Fecha a camada traseira de nuvens -->
     </div>
 
+    <!-- Imagem principal do personagem Luffy em Gear 5 flutuando -->
     <img class="luffy" src="assets/luffy-gear5.png" alt="Luffy em sua forma Gear 5">
 
+    <!-- Bloco à direita com a arte de boas-vindas e o botão de avançar -->
     <div class="welcome">
+      <!-- Arte em pixel art com a mensagem de boas-vindas -->
       <img class="welcome-art" src="assets/bem-vindo-completo.png" alt="Bem-vindo ao meu portfólio. Vamos começar a se aprofundar no oceano da Grand Line?">
+      <!-- Botão interativo que inicia a transição para o vídeo e o portfólio -->
       <button class="continue" type="button" aria-label="Continuar">
+        <!-- Imagem visual do botão circular -->
         <img src="assets/botao.png" alt="">
+      <!-- Fecha o botão de continuar -->
       </button>
+    <!-- Fecha o bloco .welcome -->
     </div>
 
+    <!-- Camada de nuvens que passam na frente do personagem para dar profundidade -->
     <div class="cloud-layer cloud-layer-front" aria-hidden="true">
+      <!-- Nuvem decorativa 5 (primeiro plano) -->
       <img class="cloud c5" src="assets/nuvem-01.png" alt="">
+      <!-- Nuvem decorativa 6 (primeiro plano) -->
       <img class="cloud c6" src="assets/nuvem-02.png" alt="">
+      <!-- Nuvem decorativa 7 (primeiro plano) -->
       <img class="cloud c7" src="assets/nuvem-04.png" alt="">
+      <!-- Nuvem decorativa 8 (primeiro plano) -->
       <img class="cloud c8" src="assets/nuvem-05.png" alt="">
+      <!-- Nuvem decorativa 9 (primeiro plano) -->
       <img class="cloud c9" src="assets/nuvem-07.png" alt="">
+      <!-- Nuvem decorativa 10 (primeiro plano) -->
       <img class="cloud c10" src="assets/nuvem-09.png" alt="">
+    <!-- Fecha a camada frontal de nuvens -->
     </div>
+  <!-- Fecha a seção de introdução -->
   </section>
 
+  <!-- Seção onde o vídeo de transição é exibido antes de revelar o portfólio -->
   <section class="video-screen" id="videoScreen" aria-label="Apresentação em vídeo">
+    <!-- Player de vídeo pré-carregado, mudo, sem Picture-in-Picture, sem controles e sem foco de teclado -->
     <video id="introVideo" preload="auto" playsinline muted
       disablepictureinpicture
       disableremoteplayback
       controlslist="nodownload noplaybackrate noremoteplayback"
       tabindex="-1">
+      <!-- Arquivo de vídeo MP4 da transição -->
       <source src="assets/video-transicao.mp4" type="video/mp4">
+      <!-- Mensagem alternativa caso o navegador não suporte vídeo HTML5 -->
       Seu navegador não consegue reproduzir este vídeo.
+    <!-- Fecha a tag de vídeo -->
     </video>
+  <!-- Fecha a seção do vídeo -->
   </section>
+<!-- Fecha o contêiner da cena inicial -->
 </div>
 
+<!-- Contêiner principal da aplicação do portfólio pirata -->
 <div class="portfolio-app" id="portfolioApp">
+<!-- Fundo fixo do oceano contendo a silhueta centralizada na lua -->
 <div class="ocean" aria-hidden="true"><img class="moon-nika" src="images/nika-sombra.png" alt=""></div>
+<!-- Faixa fixa no horizonte onde o navio pirata navega continuamente -->
 <div class="ship-lane" aria-hidden="true"><img class="ship-primary" src="images/navio-referencia-recortado.png" alt=""></div>
+<!-- Cabeçalho superior do portfólio -->
 <header class="site-header">
+ <!-- Link do logotipo pirata (Jolly Roger) que leva de volta à aba Início -->
  <a class="brand" href="#inicio" data-screen-link="inicio" aria-label="Voltar para o início"><img src="images/jolly-roger.png" alt="Logo pirata"></a>
+ <!-- Barra de navegação principal com as abas da Single-Page Application -->
  <nav class="main-nav" aria-label="Navegação principal">
+  <!-- Link para a aba Início (começa marcado como ativo) -->
   <a href="#inicio" data-screen-link="inicio" class="active">Início</a>
+  <!-- Link para a aba Sobre -->
   <a href="#sobre" data-screen-link="sobre">Sobre</a>
+  <!-- Link para a aba Projetos -->
   <a href="#projetos" data-screen-link="projetos">Projetos</a>
+  <!-- Link para a aba Contato -->
   <a href="#contato" data-screen-link="contato">Contato</a>
+  <!-- Botão interativo para alternar entre modo noturno (☾) e modo claro (☀) -->
   <button class="sun-button" type="button" aria-label="Alternar para modo claro" title="Alternar tema">☾</button>
+ <!-- Fecha o menu de navegação -->
  </nav>
+<!-- Fecha o cabeçalho -->
 </header>
+<!-- Conteúdo principal da página -->
 <main>
+<!-- Seção 1: Tela Inicial (Hero Section), visível por padrão (.active) -->
 <section class="screen home-screen active" id="inicio" aria-label="Início">
+ <!-- Layout centralizado da tela inicial -->
  <div class="home-layout">
+  <!-- Área inferior do pergaminho com o botão de chamada para ação -->
   <div class="home-side"><a class="wood-button" href="#sobre" data-screen-link="sobre">Conheça mais! <b>➜</b></a></div>
+  <!-- Cartão em formato de pergaminho principal -->
   <article class="paper home-paper">
+   <!-- Hastes laterais decorativas de madeira do pergaminho (esquerda e direita) -->
    <span class="scroll-rod scroll-rod-left" aria-hidden="true"></span><span class="scroll-rod scroll-rod-right" aria-hidden="true"></span>
+   <!-- Texto introdutório curto acima do título -->
    <p class="eyebrow">Bem-vindo(a) ao meu pequeno oceano!</p>
+   <!-- Título principal da página com destaque colorido no nome -->
    <h1>Olá, eu sou <span>Alicia Flor</span></h1>
+   <!-- Subtítulo destacando a área de atuação -->
    <p class="lead">Estudante de Desenvolvimento de Sistemas<br>e exploradora de ideias digitais.</p>
+   <!-- Parágrafo de apresentação do propósito do portfólio -->
    <p>Este é meu espaço para compartilhar projetos, aprendizados e um pouco da minha jornada pelo mundo da tecnologia.</p>
+  <!-- Fecha o artigo do pergaminho inicial -->
   </article>
+ <!-- Fecha o contêiner .home-layout -->
  </div>
+<!-- Fecha a seção Início -->
 </section>
+<!-- Seção 2: Tela Sobre mim, habilidades, trajetória, conquistas e interesses -->
 <section class="screen" id="sobre" aria-label="Sobre">
+ <!-- Grade superior com 3 colunas: retrato, história e habilidades -->
  <div class="about-grid">
+  <!-- Moldura com o retrato em pixel art da autora -->
   <figure class="portrait"><img src="images/foto-alicia.png" alt="Retrato em pixel art"></figure>
+  <!-- Cartão de biografia -->
   <article class="paper bio">
+   <!-- Título da biografia -->
    <h3>Minha história</h3>
-   <p>Sou estudante do curso técnico em Desenvolvimento de Sistemas na Escola SENAI “Prof. João Baptista Salles da Silva”, com grande interesse em transformar ideias em soluções digitais funcionais.</p>
-   <p>Durante minha formação, tenho desenvolvido projetos práticos utilizando JavaScript, Python, HTML, CSS, PHP e banco de dados SQL, sempre buscando escrever um código limpo e bem estruturado.</p>
-   <p>Sou uma pessoa proativa, com facilidade para aprender novas tecnologias e resolver problemas de forma criativa. Acredito que a programação é uma ferramenta poderosa para impactar positivamente a vida das pessoas e otimizar processos.</p>
+   <!-- Bloco de texto formatado em 2 colunas via CSS Columns (column-count e column-gap) -->
+   <div class="bio-columns">
+    <!-- Primeiro parágrafo da biografia (formação no SENAI) -->
+    <p>Sou estudante do curso técnico em Desenvolvimento de Sistemas na Escola SENAI “Prof. João Baptista Salles da Silva”, com grande interesse em transformar ideias em soluções digitais funcionais.</p>
+    <!-- Segundo parágrafo da biografia (tecnologias estudadas) -->
+    <p>Durante minha formação, tenho desenvolvido projetos práticos utilizando JavaScript, Python, HTML, CSS, PHP e banco de dados SQL, sempre buscando escrever um código limpo e bem estruturado.</p>
+    <!-- Terceiro parágrafo da biografia (perfil pessoal e objetivos) -->
+    <p>Sou uma pessoa proativa, com facilidade para aprender novas tecnologias e resolver problemas de forma criativa. Acredito que a programação é uma ferramenta poderosa para impactar positivamente a vida das pessoas e otimizar processos.</p>
+   <!-- Fecha o contêiner de colunas -->
+   </div>
+   <!-- Etiquetas rápidas resumindo identidade e interesses -->
    <div class="facts"><span>⌘ Desenvolvimento</span><span>⌖ Brasil</span><span>♥ One Piece</span></div>
+  <!-- Fecha o cartão de biografia -->
   </article>
+  <!-- Barra lateral com as barras de progresso das habilidades técnicas -->
   <aside class="paper skills"><h3>Minhas habilidades</h3>
+   <!-- Barra de habilidade 1: HTML & CSS (88%) -->
    <div class="skill"><label>HTML &amp; CSS</label><div class="meter"><i style="width:88%"></i></div></div>
+   <!-- Barra de habilidade 2: JavaScript (76%) -->
    <div class="skill"><label>JavaScript</label><div class="meter orange"><i style="width:76%"></i></div></div>
+   <!-- Barra de habilidade 3: Python (65%) -->
    <div class="skill"><label>Python</label><div class="meter yellow"><i style="width:65%"></i></div></div>
+   <!-- Barra de habilidade 4: PHP (70%) -->
    <div class="skill"><label>PHP</label><div class="meter blue"><i style="width:70%"></i></div></div>
+   <!-- Barra de habilidade 5: SQL / Banco de dados (68%) -->
    <div class="skill"><label>SQL / Banco de dados</label><div class="meter green"><i style="width:68%"></i></div></div>
+   <!-- Barra de habilidade 6: Trabalho em equipe (85%) -->
    <div class="skill"><label>Trabalho em equipe</label><div class="meter purple"><i style="width:85%"></i></div></div>
+  <!-- Fecha o painel de habilidades -->
   </aside>
+ <!-- Fecha a grade superior .about-grid -->
  </div>
+ <!-- Grade intermediária com 2 colunas: trajetória e conquistas -->
  <div class="about-extras">
+  <!-- Cartão com a linha do tempo cronológica -->
   <article class="paper"><h3>Minha trajetória</h3><ul class="timeline">
+   <!-- Marco de 2016–2018 -->
    <li><b>2016–2018</b><span>Apresentação de dança hip-hop e apresentação musical.</span></li>
+   <!-- Marco de 2021 -->
    <li><b>2021</b><span>Participação em basquete, Taekwondo e grupo de dança em Vinhedo.</span></li>
+   <!-- Marco de 2025 -->
    <li><b>2025</b><span>Grupo de apoio escolar, Juventudes Anti-Misoginia, projetos de conscientização, pintura mural e participação em olimpíadas (OBG, OBMEP, OP e OBA).</span></li>
+   <!-- Marco de 2026 -->
    <li><b>2026</b><span>GrandPrix SENAI, grupo NPA-ADC, Juventudes Anti-Misoginia e desenvolvimento de site para o projeto ODS 12.</span></li>
+  <!-- Fecha a lista de trajetória -->
   </ul></article>
+  <!-- Cartão com certificados, medalhas e conquistas -->
   <article class="paper"><h3>Conquistas</h3><ul class="treasures">
-   <li>Medalha de prata na OBG (2025)</li><li>Certificados de participação em projetos escolares e SELIBI (2025)</li><li>Certificado de participação no GrandPrix SENAI (2026)</li><li>Participação em iniciativas de impacto social e educação</li>
+   <!-- Conquista 1 -->
+   <li>Medalha de prata na OBG (2025)</li>
+   <!-- Conquista 2 -->
+   <li>Certificados de participação em projetos escolares e SELIBI (2025)</li>
+   <!-- Conquista 3 -->
+   <li>Certificado de participação no GrandPrix SENAI (2026)</li>
+   <!-- Conquista 4 -->
+   <li>Participação em iniciativas de impacto social e educação</li>
+  <!-- Fecha a lista de conquistas -->
   </ul></article>
+ <!-- Fecha a grade .about-extras -->
  </div>
+ <!-- Grade inferior com 3 pergaminhos de interesses pessoais -->
  <div class="interest-scrolls">
+  <!-- Cartão de hobbies -->
   <article class="paper"><h3>Meus hobbies</h3><p>Tocar guitarra · Desenhar · Pintar · Estudar programação · Assistir</p></article>
+  <!-- Cartão de animes favoritos -->
   <article class="paper"><h3>Animes</h3><p>One Piece · Dr. Stone · Attack on Titan · Jujutsu Kaisen · My Hero Academia · Diários de uma Apotecária · A Voz do Silêncio</p></article>
+  <!-- Cartão de músicas favoritas -->
   <article class="paper"><h3>Músicas</h3><p>Self Aware · Bling-Bang-Bang-Born · Mania de Você · In Bloom · País Tropical · Atlantis · bellyache</p></article>
+ <!-- Fecha a grade de interesses -->
  </div>
+<!-- Fecha a seção Sobre -->
 </section>
+<!-- Seção 3: Tela de Projetos desenvolvidos -->
 <section class="screen" id="projetos" aria-label="Projetos">
+ <!-- Layout com placas temáticas à esquerda e cartões de projeto à direita -->
  <div class="projects-layout">
+  <!-- Coluna lateral com placas decorativas -->
   <aside class="project-filters">
+   <!-- Placa 1 -->
    <a class="wood-button" href="#projetos">Código</a>
+   <!-- Placa 2 -->
    <a class="wood-button" href="#projetos">Criação</a>
+   <!-- Placa 3 -->
    <a class="wood-button" href="#projetos">Aprendizado</a>
+   <!-- Placa 4 -->
    <a class="wood-button" href="#projetos">E muito mais!</a>
+  <!-- Fecha a barra lateral -->
   </aside>
+  <!-- Grade de 2 colunas com os 4 projetos -->
   <div class="project-grid">
+   <!-- Card do Projeto 1: Moda Sustentável -->
    <article class="paper project-card">
+    <!-- Imagem de capa do projeto -->
     <img src="images/projeto-moda.png" alt="Capa do projeto Moda Sustentável">
+    <!-- Corpo textual do card -->
     <div>
+     <!-- Tag de categoria -->
      <span class="tag">Web · ODS 12</span>
+     <!-- Título do projeto -->
      <h3>Moda Sustentável</h3>
+     <!-- Descrição resumida -->
      <p>Aplicação web desenvolvida no projeto NPA-ADC, conectando tecnologia e sustentabilidade.</p>
+     <!-- Tecnologias utilizadas -->
      <p class="tech">HTML · CSS · JavaScript</p>
+     <!-- Botão externo para o repositório no GitHub -->
      <a class="red-button" href="https://github.com/AliciaEPFlor/moda" target="_blank" rel="noreferrer">Ver projeto <b>➜</b></a>
+    <!-- Fecha o corpo textual -->
     </div>
+   <!-- Fecha o card 1 -->
    </article>
+   <!-- Card do Projeto 2: WWAnalog -->
    <article class="paper project-card">
+    <!-- Imagem de capa do projeto -->
     <img src="images/projeto-wwanalog.png" alt="Capa do projeto WWAnalog">
+    <!-- Corpo textual do card -->
     <div>
+     <!-- Tag de categoria -->
      <span class="tag">Wiki · PHP</span>
+     <!-- Título do projeto -->
      <h3>WWAnalog</h3>
+     <!-- Descrição resumida -->
      <p>Projeto integrador: uma wiki dedicada a catalogar obras de Analog Horror.</p>
+     <!-- Tecnologias utilizadas -->
      <p class="tech">PHP · PostgreSQL · CSS</p>
+     <!-- Botão externo para o repositório no GitHub -->
      <a class="red-button" href="https://github.com/AliciaEPFlor/wwanalog" target="_blank" rel="noreferrer">Ver repositório <b>➜</b></a>
+    <!-- Fecha o corpo textual -->
     </div>
+   <!-- Fecha o card 2 -->
    </article>
+   <!-- Card do Projeto 3: Doces Dulzia -->
    <article class="paper project-card">
+    <!-- Imagem de capa do projeto -->
     <img src="images/projeto-dulzia.png" alt="Capa do projeto Doces Dulzia">
+    <!-- Corpo textual do card -->
     <div>
+     <!-- Tag de categoria -->
      <span class="tag">Web · CSS</span>
+     <!-- Título do projeto -->
      <h3>Doces Dulzia</h3>
+     <!-- Descrição resumida -->
      <p>Site de loja de doces e receitas desenvolvido apenas com CSS e estruturação visual.</p>
+     <!-- Tecnologias utilizadas -->
      <p class="tech">HTML · CSS</p>
+     <!-- Botão externo para o repositório no GitHub -->
      <a class="red-button" href="https://github.com/AliciaEPFlor/Doces-Dulzia" target="_blank" rel="noreferrer">Ver repositório <b>➜</b></a>
+    <!-- Fecha o corpo textual -->
     </div>
+   <!-- Fecha o card 3 -->
    </article>
+   <!-- Card do Projeto 4: Surpresa de Aniversário -->
    <article class="paper project-card">
+    <!-- Imagem de capa do projeto -->
     <img src="images/projeto-surpresa.png" alt="Capa do projeto Surpresa de Aniversário">
+    <!-- Corpo textual do card -->
     <div>
+     <!-- Tag de categoria -->
      <span class="tag">Web · Homenagem</span>
+     <!-- Título do projeto -->
      <h3>Surpresa de Aniversário</h3>
+     <!-- Descrição resumida -->
      <p>Site de mensagens desenvolvido como presente surpresa para o professor Luiz Platini.</p>
+     <!-- Tecnologias utilizadas -->
      <p class="tech">HTML · CSS · JavaScript</p>
+     <!-- Botão externo para o repositório no GitHub -->
      <a class="red-button" href="https://github.com/AliciaEPFlor/Site_Surpresa_Platini" target="_blank" rel="noreferrer">Ver repositório <b>➜</b></a>
+    <!-- Fecha o corpo textual -->
     </div>
+   <!-- Fecha o card 4 -->
    </article>
+  <!-- Fecha a grade de projetos -->
   </div>
+ <!-- Fecha o layout de projetos -->
  </div>
+ <!-- Cartão de nota especial com border-image e emblema pirata -->
  <div class="paper project-note"><img src="images/logo-pirata.png" alt="Logo pirata"><p><strong>Todo projeto é uma nova ilha para explorar.</strong><br>Novos trabalhos serão adicionados conforme minha jornada continuar.</p></div>
+<!-- Fecha a seção Projetos -->
 </section>
+<!-- Seção 4: Tela de Contato, Redes Sociais e Download/Impressão -->
 <section class="screen" id="contato" aria-label="Contato">
+ <!-- Grade de 2 colunas para redes sociais e ações de contato -->
  <div class="contact-grid">
+  <!-- Cartão 1: Links para redes sociais -->
   <article class="paper contact-card"><h3>Encontre-me por aqui</h3>
+   <!-- Link externo para o LinkedIn -->
    <a href="https://www.linkedin.com/in/alicia-elizabeth-pilar-flor/" target="_blank" rel="noreferrer"><span>in</span> LinkedIn</a>
+   <!-- Link externo para o GitHub -->
    <a href="https://github.com/AliciaEPFlor" target="_blank" rel="noreferrer"><span>⌘</span> GitHub</a>
+   <!-- Link externo para o Instagram principal -->
    <a href="https://www.instagram.com/_oleandro._.verde_/" target="_blank" rel="noreferrer"><span>◎</span> Instagram</a>
+   <!-- Link externo para o Instagram de música -->
    <a href="https://www.instagram.com/_oleandro._.toca_/" target="_blank" rel="noreferrer"><span>♫</span> Instagram música</a>
+  <!-- Fecha o cartão de redes sociais -->
   </article>
-  <article class="paper contact-card"><h3>Uma mensagem no horizonte</h3><p>Você pode entrar em contato diretamente pelos meus perfis profissionais. Será um prazer conhecer sua ideia!</p><button class="red-button copy-email-btn" type="button" data-email="aliciaelizabethpilarflor@gmail.com">Enviar e-mail <b>➜</b></button><span class="copy-feedback" role="status" aria-live="polite"></span></article>
+  <!-- Cartão 2: Cópia de e-mail e botão unificado de download do currículo PDF + impressão -->
+  <article class="paper contact-card">
+    <!-- Título do cartão -->
+    <h3>Uma mensagem no horizonte</h3>
+    <!-- Texto de convite ao contato -->
+    <p>Você pode entrar em contato diretamente pelos meus perfis profissionais ou baixar meu currículo completo. Será um prazer conhecer sua ideia!</p>
+    <!-- Agrupamento flexível dos botões de ação -->
+    <div class="contact-actions">
+      <!-- Botão que copia o e-mail para a área de transferência via JavaScript -->
+      <button class="red-button copy-email-btn" type="button" data-email="aliciaelizabethpilarflor@gmail.com">Enviar e-mail <b>➜</b></button>
+      <!-- Botão unificado que baixa o arquivo curriculo-alicia-flor.pdf e dispara window.print() -->
+      <a class="wood-button download-cv-btn" id="downloadPrintBtn" href="assets/curriculo-alicia-flor.pdf" download="Curriculo-Alicia-Flor.pdf" title="Baixar currículo em PDF e abrir opção de impressão">Baixar currículo em PDF <b>⬇</b></a>
+    <!-- Fecha o agrupamento de botões -->
+    </div>
+    <!-- Área de status acessível onde aparece o balão "Email copiado!" -->
+    <span class="copy-feedback" role="status" aria-live="polite"></span>
+  <!-- Fecha o cartão 2 -->
+  </article>
+ <!-- Fecha a grade de contato -->
  </div>
+<!-- Fecha a seção Contato -->
 </section>
+<!-- Fecha o conteúdo principal -->
 </main>
+<!-- Rodapé com identificação da autora e ano de criação -->
 <footer><p>© 2026 Alicia Flor · Feito com criatividade, código e espírito aventureiro.</p></footer>
+<!-- Fecha o contêiner principal do portfólio -->
 </div>
+<!-- Importa o arquivo JavaScript com toda a interatividade do site -->
 <script src="js/script.js"></script>
+<!-- Fecha o corpo e o documento HTML -->
 </body></html>
